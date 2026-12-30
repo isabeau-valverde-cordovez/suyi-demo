@@ -1,7 +1,7 @@
 // Una sola puerta a los datos. Con servidor llama a /api; en la demostración ejecuta
 // las mismas reglas de core.js sobre los datos de este navegador.
-import { ejecutar, nuevoId, ErrorAmuley } from './core.js?v=578b55df93';
-import { datosDeEjemplo } from './demo-datos.js?v=578b55df93';
+import { ejecutar, nuevoId, ErrorAmuley } from './core.js?v=737fd1aa86';
+import { datosDeEjemplo } from './demo-datos.js?v=737fd1aa86';
 
 const CLAVE = 'amuley-demo-1', ROL = 'amuley-demo-rol';
 export const demo = {

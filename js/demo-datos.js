@@ -1,5 +1,5 @@
 // Datos ficticios de la demostración. Se muestran siempre con el rótulo "Datos de ejemplo".
-import { PLANTILLAS } from './plantillas.js?v=578b55df93';
+import { PLANTILLAS } from './plantillas.js?v=737fd1aa86';
 export function datosDeEjemplo(ahora) {
   const MIN = 6e4, DIA = 864e5, org = 'demo';
   const s = { org: { demo: { id: 'demo', nombre: 'Empresa de ejemplo', plan: 'empresa', tipo: 'empresa', creada: ahora, ejemplo: true } }, usuario: {}, puesto: {}, tarea: {}, version: {}, persona: {}, sesion: {}, aviso: {}, apoyo: {} };

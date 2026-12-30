@@ -1,10 +1,10 @@
 // Validación con usuarios: planilla, resultados y materiales del kit. Metas fijadas antes de probar.
-import { NOMBRE } from './marca.js?v=578b55df93';
-import { calcularValidacion, OPINIONES } from './core.js?v=578b55df93';
-import { PLANTILLAS, PAPEL } from './plantillas.js?v=578b55df93';
-import { h, qr, enlace, anunciar, puedeImprimir, descargar, copiar, csv, numero } from './util.js?v=578b55df93';
-import { api } from './api.js?v=578b55df93';
-import { intenta } from './panel.js?v=578b55df93';
+import { NOMBRE } from './marca.js?v=737fd1aa86';
+import { calcularValidacion, OPINIONES } from './core.js?v=737fd1aa86';
+import { PLANTILLAS, PAPEL } from './plantillas.js?v=737fd1aa86';
+import { h, qr, enlace, anunciar, puedeImprimir, descargar, copiar, csv, numero } from './util.js?v=737fd1aa86';
+import { api } from './api.js?v=737fd1aa86';
+import { intenta } from './panel.js?v=737fd1aa86';
 
 const ORDEN = [['carpeta', 'papel', 'sobre'], ['sobre', 'app', 'carpeta'], ['sobre', 'papel', 'carpeta'], ['carpeta', 'app', 'sobre'], ['carpeta', 'papel', 'sobre']];
 const orden = i => { const [a, m, b] = ORDEN[i]; return `Primero ${a} con ${m === 'papel' ? 'papel' : NOMBRE}. Después ${b} con ${m === 'papel' ? NOMBRE : 'papel'}.`; };

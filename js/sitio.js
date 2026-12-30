@@ -1,13 +1,13 @@
 // Sitio público, prueba en mesa y acceso.
-import { LOGO, NOMBRE, PRUEBAS } from './marca.js?v=578b55df93';
-import { MOTIVOS, OPINIONES, PLANES, IMPLEMENTACION } from './core.js?v=578b55df93';
-import { dibujo } from './dibujos.js?v=578b55df93';
-import { PLANTILLAS } from './plantillas.js?v=578b55df93';
-import { h, crudo, hora, pesos, numero, leerLocal, guardarLocal, copiar, anunciar } from './util.js?v=578b55df93';
-import { menuAcc } from './accesibilidad.js?v=578b55df93';
-import { api, demo } from './api.js?v=578b55df93';
-import { montarGuia } from './guia.js?v=578b55df93';
-import { intenta } from './panel.js?v=578b55df93';
+import { LOGO, NOMBRE, PRUEBAS } from './marca.js?v=737fd1aa86';
+import { MOTIVOS, OPINIONES, PLANES, IMPLEMENTACION } from './core.js?v=737fd1aa86';
+import { dibujo } from './dibujos.js?v=737fd1aa86';
+import { PLANTILLAS } from './plantillas.js?v=737fd1aa86';
+import { h, crudo, hora, pesos, numero, leerLocal, guardarLocal, copiar, anunciar } from './util.js?v=737fd1aa86';
+import { menuAcc } from './accesibilidad.js?v=737fd1aa86';
+import { api, demo } from './api.js?v=737fd1aa86';
+import { montarGuia } from './guia.js?v=737fd1aa86';
+import { intenta } from './panel.js?v=737fd1aa86';
 
 const ir = r => { location.hash = r; };
 const DONACION = 24, MINIMO = 553553;

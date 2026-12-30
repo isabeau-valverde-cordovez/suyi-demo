@@ -1,6 +1,6 @@
-import { dibujo } from './dibujos.js?v=578b55df93';
-import { qrcode } from '../vendor/qrcode.js?v=578b55df93';
-import { demo } from './api.js?v=578b55df93';
+import { dibujo } from './dibujos.js?v=737fd1aa86';
+import { qrcode } from '../vendor/qrcode.js?v=737fd1aa86';
+import { demo } from './api.js?v=737fd1aa86';
 
 // Plantillas HTML que escapan todo por defecto. crudo() marca lo que ya es HTML seguro.
 class Crudo { constructor(s) { this.s = s; } toString() { return this.s; } }

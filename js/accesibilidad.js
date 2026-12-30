@@ -1,6 +1,6 @@
 // Accesibilidad: menú del encabezado y barra inferior.
 // Las preferencias se guardan en el navegador y valen para toda la web.
-import { h, crudo, pref, cambiarPref, anunciar, decir, callar } from './util.js?v=578b55df93';
+import { h, crudo, pref, cambiarPref, anunciar, decir, callar } from './util.js?v=737fd1aa86';
 
 export const TAMANOS = [['A', 'normal'], ['A+', 'grande'], ['A++', 'muy grande']];
 // Ayudas que solo se encienden desde la barra. La guía las muestra si están activas, para poder apagarlas.

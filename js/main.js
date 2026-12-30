@@ -1,9 +1,9 @@
-import { aplicarPref, callar, h } from './util.js?v=578b55df93';
-import { vistaInicio, vistaPrueba, vistaEntrar } from './sitio.js?v=578b55df93';
-import { vistaPersona } from './persona.js?v=578b55df93';
-import { vistaPanel } from './panel.js?v=578b55df93';
-import { pantallaAcc } from './accesibilidad.js?v=578b55df93';
-import { demo } from './api.js?v=578b55df93';
+import { aplicarPref, callar, h } from './util.js?v=737fd1aa86';
+import { vistaInicio, vistaPrueba, vistaEntrar } from './sitio.js?v=737fd1aa86';
+import { vistaPersona } from './persona.js?v=737fd1aa86';
+import { vistaPanel } from './panel.js?v=737fd1aa86';
+import { pantallaAcc } from './accesibilidad.js?v=737fd1aa86';
+import { demo } from './api.js?v=737fd1aa86';
 
 const el = document.getElementById('app'), TITULO = document.title;
 const SECCIONES = ['como-funciona', 'ahorro', 'planes', 'validacion', 'contacto', 'privacidad', 'fuentes'];
